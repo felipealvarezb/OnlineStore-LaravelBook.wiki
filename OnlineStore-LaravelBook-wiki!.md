@@ -1,5 +1,5 @@
 ## Description project 
-This is the code that was developed in the book practical laravel - develop clean applications written by Daniel Correa and Paola Vallejo, with some modifications made by me.
+This is the code that was developed based in the book _Practical Laravel - develop clean MVC applications_ written by Daniel Correa and Paola Vallejo, with some modifications made by me.
 
 
 
